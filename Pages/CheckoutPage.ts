@@ -30,7 +30,7 @@ async completeCheckout(details: {
     city: string;
     address: string;
   }) {
-    // Only fill shipping fields if no saved address is pre-selected
+    
     if (await this.nameInput.isVisible()) {
       await this.nameInput.fill(details.name);
       await this.emailInput.fill(details.email);
