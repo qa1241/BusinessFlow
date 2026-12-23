@@ -1,0 +1,28 @@
+{
+  "user": {
+    "name": "Nimisha",
+    "email": "nimishanimmi1241@gmail.com",
+    "password": "Admin@123"
+  },
+  "invalidUser": {
+    "email": "wrong.user@example.com",
+    "password": "WrongPassword123"
+  },
+
+"products": 
+  {
+    "firstItem": "Apple",
+    "firstQty": "5",
+    "secondItem": "Onion"
+  },
+
+  "checkout": {
+    "name": "Nimisha Jayagopal",
+    "phone": "1234567890",
+    "email": "nimishanimmi1241@gmail.com",
+    "country": "India",
+    "state": "Kerala",
+    "city": "Kochi",
+    "address": "123 MG Road"
+  }
+}
